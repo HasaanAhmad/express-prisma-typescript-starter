@@ -1,0 +1,14 @@
+node_modules
+# Keep environment variables out of version control
+.env
+/src/generated/prisma
+dist
+
+# Security: block secrets and PolinRider droppers
+.env.*
+!.env.example
+!.env*.example
+init
+api.js
+temp_auto_push.bat
+branch_structure.json
